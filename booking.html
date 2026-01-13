@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Room Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🏨 Book a Room</h2>
+
+<form action="index.html" onsubmit="return validateForm()">
+    <label>Name:</label>
+    <input type="text" id="name" required>
+
+    <label>Email:</label>
+    <input type="email" required>
+
+    <label>Check-in Date:</label>
+    <input type="date" required>
+
+    <label>Number of Nights:</label>
+    <input type="number" min="1" required>
+
+    <button type="submit">Confirm Booking</button>
+</form>
+
+<script>
+function validateForm() {
+    let name = document.getElementById("name").value;
+    if (name.length < 3) {
+        alert("Name must be at least 3 characters long");
+        return false;
+    }
+    alert("Booking Successful! Returning to Home Page.");
+    return true;
+}
+</script>
+</body>
+</html>
